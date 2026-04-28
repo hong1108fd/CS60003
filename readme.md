@@ -85,7 +85,7 @@ python train.py
 ```
 
 训练完成后：
-- 模型权重保存在 `best_model.npy`
+- 模型权重保存在 `best_model.npy`，下载链接https://drive.google.com/file/d/163hJueJuR72__R0V4DFZSgb4ReJlEd0e/view?usp=sharing
 - 训练历史和可视化结果保存在 `outputs/` 目录
 
 ### 3. 生成可视化图表
